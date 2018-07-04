@@ -1,4 +1,5 @@
-#Installing on Ubuntu x64 18.04 LTS (standard GNOME flavour).
+# Installing on Ubuntu x64 18.04 LTS (standard GNOME flavour).
+Possibly applicable to other Debian-based distributions, too.
 
 Side note: GTK and LibGTK version
 ```
@@ -14,7 +15,7 @@ sudo apt install libgtk2.0-dev
 sudo apt install libxtst-dev
 
 cd cellwriter
-follow INSTALL
+# follow INSTALL
 ```
 
 Run: 'Windows key' or click at top left 'Activities' menu. Then type "cellwriter" and Enter.
